@@ -1,3 +1,3 @@
 Welcome to EhentaiView
 
-See the backend [Api](./Api)
+See the backend [Api](Api)
