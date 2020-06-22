@@ -1,4 +1,4 @@
-**这里展示所有用到的的 exhentai 相关 api，所有ex接口都需要登录 `e-hentai` 获取 `cookie` 验证**
+**这里展示所有用到的 exhentai 相关 api，所有ex接口都需要登录 `e-hentai` 获取 `cookie` 验证**
 
 ## 相关说明
 
