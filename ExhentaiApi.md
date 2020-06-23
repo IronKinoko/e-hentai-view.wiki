@@ -127,7 +127,8 @@ method: GET
 query:{
   "page": "分页 不传默认是0",
   "f_search": "搜索内容",
-  "f_cats": "分类查询 用的是十位二进制控制，具体看可以看ex原页面分类点击事件 不传默认用设置中的分类"
+  "f_cats": "分类查询 用的是十位二进制控制，具体看可以看ex原页面分类点击事件 不传默认用设置中的分类",
+  "inline_set": "'dm_' + [m, p, l, e, t] 列表展示模式，从这五个中选择一个和前面dm_组合。例子：dm_p，参数解释{m: Minimal, p: Minimal+, l: Compact, e: Extended,t: Thumbnail}"
 }
  
 // 请求例子
